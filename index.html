@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="refresh" content="3; url=https://yongtenglei.com/" />
+    <title>A new place - Yongteng Lei</title>
+    <link rel="canonical" href="https://yongtenglei.com/" />
+    <link
+      rel="preload"
+      href="/fonts/courier-prime-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <style>
+      @font-face {
+        font-family: "Courier Prime";
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/fonts/courier-prime-latin-400-normal.woff2") format("woff2");
+      }
+
+      @font-face {
+        font-family: "Courier Prime";
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/fonts/courier-prime-latin-700-normal.woff2") format("woff2");
+      }
+
+      :root {
+        color-scheme: light dark;
+        --paper: #fff8dc;
+        --ink: #1f1a14;
+        --rule: #c7a86c;
+        --link: #003399;
+        --link-visited: #5b2c88;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --paper: #27221b;
+          --ink: #d8ceb8;
+          --rule: #6b5c42;
+          --link: #95b2d6;
+          --link-visited: #b8a3cc;
+        }
+      }
+
+      body {
+        margin: 0;
+        padding: 3.5rem 1.5rem;
+        background: var(--paper);
+        color: var(--ink);
+        font:
+          16.5px/1.78 "Courier Prime",
+          "Courier New",
+          Courier,
+          monospace;
+      }
+
+      main {
+        max-width: 56ch;
+        margin: 0 auto;
+      }
+
+      p {
+        margin: 0 0 1.2rem;
+      }
+
+      .destination {
+        margin: 1.5rem 0;
+        padding: 0.75rem 0;
+        border-top: 1px dotted var(--rule);
+        border-bottom: 1px dotted var(--rule);
+      }
+
+      a {
+        color: var(--link);
+        text-underline-offset: 2px;
+      }
+
+      a:visited {
+        color: var(--link-visited);
+      }
+
+      .sign {
+        margin-top: 1.75rem;
+        text-align: right;
+        line-height: 1.65;
+      }
+
+      .sign p {
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p>Hola, amigo,</p>
+      <p>
+        I have moved a little further down the road.<br />
+        Give me a moment, and let me lead you to my new place:
+      </p>
+      <p class="destination">
+        &rarr; <a href="https://yongtenglei.com/">yongtenglei.com</a>
+      </p>
+      <div class="sign">
+        <p>Yours on the road,</p>
+        <p><strong>Yongteng</strong></p>
+      </div>
+    </main>
+  </body>
+</html>
